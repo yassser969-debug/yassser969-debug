@@ -40,6 +40,7 @@ I use Python for analysis and for building small applications. I am a finance pr
 | **[SettleTrail](https://github.com/yassser969-debug/fintech-agent-skills)** | Explainable, local-first reconciliation of sales records, payment provider settlements and bank deposits. Every difference is traced to source rows and labelled by evidence strength; ambiguous data stops for a decision. CLI and Agent Skill, tested on synthetic data. | v0.1.0 (early release) |
 | **[Survey Analytics Studio](https://github.com/yassser969-debug/survey-pro-ai-analytics-app)** | Streamlit app for auditing, exploring and comparing survey datasets: data quality, Cronbach's alpha, crosstabs, open-text keywords, dataset comparison, Excel export and optional AI interpretation. Includes tests and synthetic sample data. | Active |
 | **[AI Survey Dashboard](https://github.com/yassser969-debug/survey-ai-dashboard)** | First prototype of the survey analysis workflow: frequency tables, crosstabs, reliability and AI-assisted interpretation for a single Excel file. | Prototype |
+| **[MandateTrace](https://github.com/yassser969-debug/mandatetrace)** | Replays which payment consent applied to each past payment, checks limits and bounds the affected value when event order is uncertain. CLI and Claude Agent Skill, tested on synthetic data. | v0.1.0 (early release) |
 
 ### Current interests
 
